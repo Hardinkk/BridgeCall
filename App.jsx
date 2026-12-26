@@ -374,3 +374,4 @@ export function JoinPage({ roomId, navigate, embedded = false, onJoined }) {
     </div>
   );
 }
+
